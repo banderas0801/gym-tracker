@@ -1,4 +1,4 @@
-=== BẮT ĐẦU SỬA LỖI 502 & BUILD: 2026-11-19T02:44:37.008Z ===
+=== BẮT ĐẦU SỬA LỖI 502 & BUILD: 2026-11-20T04:08:41.464Z ===
 Đang kết nối máy chủ VPS 103.77.209.87...
 ✅ Đã kết nối VPS thành công!
 
@@ -8,34 +8,34 @@
 ┌─────┬───────────────────┬─────────────┬─────────┬─────────┬──────────┬────────┬──────┬───────────┬──────────┬──────────┬──────────┬──────────┐
 │ id  │ name              │ namespace   │ version │ mode    │ pid      │ uptime │ ↺    │ status    │ cpu      │ mem      │ user     │ watching │
 ├─────┼───────────────────┼─────────────┼─────────┼─────────┼──────────┼────────┼──────┼───────────┼──────────┼──────────┼──────────┼──────────┤
-│ 16  │ agent-dech        │ default     │ N/A     │ fork    │ 295340   │ 30D    │ 1    │ online    │ 0%       │ 7.3mb    │ root     │ disabled │
-│ 15  │ agent-gehihi      │ default     │ N/A     │ fork    │ 295329   │ 30D    │ 1    │ online    │ 0%       │ 7.3mb    │ root     │ disabled │
-│ 17  │ agent-matnet      │ default     │ N/A     │ fork    │ 295355   │ 30D    │ 1    │ online    │ 0%       │ 7.5mb    │ root     │ disabled │
-│ 9   │ buzz-council      │ default     │ N/A     │ fork    │ 328221   │ 30D    │ 6    │ online    │ 0%       │ 22.7mb   │ root     │ disabled │
-│ 18  │ flowdesk          │ default     │ 0.1.0   │ fork    │ 668447   │ 15D    │ 18   │ online    │ 0%       │ 11.1mb   │ root     │ disabled │
-│ 10  │ gemini-proxy      │ default     │ N/A     │ fork    │ 3393340  │ 20D    │ 26   │ online    │ 0%       │ 9.0mb    │ root     │ disabled │
-│ 176 │ gym-tracker       │ default     │ N/A     │ fork    │ 303050   │ 16D    │ 0    │ online    │ 0%       │ 52.1mb   │ root     │ disabled │
-│ 0   │ maccanh           │ default     │ 1.0.0   │ fork    │ 3956799  │ 3D     │ 84   │ online    │ 0%       │ 74.1mb   │ root     │ disabled │
-│ 12  │ muse-agent        │ default     │ N/A     │ fork    │ 295394   │ 30D    │ 16   │ online    │ 0%       │ 6.3mb    │ root     │ disabled │
-│ 11  │ muse-bridge       │ default     │ N/A     │ fork    │ 1391148  │ 27D    │ 1    │ online    │ 0%       │ 30.1mb   │ root     │ disabled │
-│ 186 │ ta-ao-reader      │ default     │ N/A     │ fork    │ 3956766  │ 3D     │ 0    │ online    │ 0%       │ 62.1mb   │ root     │ disabled │
-│ 185 │ taxcouncil-web    │ default     │ 16.4.2  │ fork    │ 447732   │ 16D    │ 0    │ online    │ 0%       │ 146.8mb  │ root     │ disabled │
-│ 5   │ vdisplay          │ default     │ N/A     │ fork    │ 91136    │ 32D    │ 0    │ online    │ 0%       │ 1.9mb    │ root     │ disabled │
-│ 187 │ vieneu-tts        │ default     │ 0.1.0   │ fork    │ 3956784  │ 3D     │ 0    │ online    │ 0%       │ 531.0mb  │ root     │ disabled │
+│ 16  │ agent-dech        │ default     │ N/A     │ fork    │ 295340   │ 32D    │ 1    │ online    │ 0%       │ 7.3mb    │ root     │ disabled │
+│ 15  │ agent-gehihi      │ default     │ N/A     │ fork    │ 295329   │ 32D    │ 1    │ online    │ 0%       │ 7.3mb    │ root     │ disabled │
+│ 17  │ agent-matnet      │ default     │ N/A     │ fork    │ 295355   │ 32D    │ 1    │ online    │ 0%       │ 7.5mb    │ root     │ disabled │
+│ 9   │ buzz-council      │ default     │ N/A     │ fork    │ 328221   │ 31D    │ 6    │ online    │ 0%       │ 22.7mb   │ root     │ disabled │
+│ 18  │ flowdesk          │ default     │ 0.1.0   │ fork    │ 668447   │ 16D    │ 18   │ online    │ 0%       │ 11.1mb   │ root     │ disabled │
+│ 10  │ gemini-proxy      │ default     │ N/A     │ fork    │ 3393340  │ 21D    │ 26   │ online    │ 0%       │ 9.0mb    │ root     │ disabled │
+│ 188 │ gym-tracker       │ default     │ N/A     │ fork    │ 930180   │ 25h    │ 0    │ online    │ 0%       │ 59.4mb   │ root     │ disabled │
+│ 0   │ maccanh           │ default     │ 1.0.0   │ fork    │ 3956799  │ 4D     │ 84   │ online    │ 0%       │ 76.7mb   │ root     │ disabled │
+│ 12  │ muse-agent        │ default     │ N/A     │ fork    │ 295394   │ 32D    │ 16   │ online    │ 0%       │ 6.3mb    │ root     │ disabled │
+│ 11  │ muse-bridge       │ default     │ N/A     │ fork    │ 1391148  │ 28D    │ 1    │ online    │ 0%       │ 28.6mb   │ root     │ disabled │
+│ 186 │ ta-ao-reader      │ default     │ N/A     │ fork    │ 3956766  │ 4D     │ 0    │ online    │ 0%       │ 58.9mb   │ root     │ disabled │
+│ 185 │ taxcouncil-web    │ default     │ 16.4.2  │ fork    │ 447732   │ 17D    │ 0    │ online    │ 0%       │ 148.7mb  │ root     │ disabled │
+│ 5   │ vdisplay          │ default     │ N/A     │ fork    │ 91136    │ 33D    │ 0    │ online    │ 0%       │ 1.9mb    │ root     │ disabled │
+│ 187 │ vieneu-tts        │ default     │ 0.1.0   │ fork    │ 3956784  │ 4D     │ 0    │ online    │ 0%       │ 531.0mb  │ root     │ disabled │
 └─────┴───────────────────┴─────────────┴─────────┴─────────┴──────────┴────────┴──────┴───────────┴──────────┴──────────┴──────────┴──────────┘
-host metrics | cpu: 7.2% | ram usage: 55.3% | lo: ⇓ 0.001mb/s ⇑ 0.001mb/s | ens192: ⇓ 0.033mb/s ⇑ 0.004mb/s drop 12/min | disk: ⇓ 0mb/s ⇑ 0.041mb/s / 63.59%
-tcp   LISTEN 0      511                *:3008             *:*    users:(("next-server (v1",pid=303071,fd=18))                                            
+host metrics | cpu: 5.3% | ram usage: 55.6% | lo: ⇓ 0.001mb/s ⇑ 0.001mb/s | ens192: ⇓ 0.031mb/s ⇑ 0.003mb/s drop 10/min | disk: ⇓ 0mb/s ⇑ 0.042mb/s / 63.85%
+tcp   LISTEN 0      511                *:3008             *:*    users:(("next-server (v1",pid=930212,fd=18))                                            
 
 --- BƯỚC 2: Kéo commit mới nhất từ GitHub ---
 
 >>> [VPS] cd /var/www/gym-tracker && git fetch origin master && git reset --hard origin/master && git log -n 3 --oneline
 From https://github.com/banderas0801/gym-tracker
  * branch            master     -> FETCH_HEAD
-   6aa7d9c..fc60a5d  master     -> origin/master
-HEAD is now at fc60a5d fix(running): remove duplicate Treadmill manual input banner, prevent pace text truncation on mobile
+   fc60a5d..43945de  master     -> origin/master
+HEAD is now at 43945de fix(running): remove duplicate Treadmill manual input banner, prevent pace text truncation on mobile
+43945de fix(running): remove duplicate Treadmill manual input banner, prevent pace text truncation on mobile
 fc60a5d fix(running): remove duplicate Treadmill manual input banner, prevent pace text truncation on mobile
 6aa7d9c feat(ui): deduplicate back buttons & banners, clean expanded run cards, add interactive 5KM Race Pace Chart
-52c7214 feat(running): complete weeks 1-12 HM training plan, peak 44km, sleep science and 4 injury recovery protocols
 
 --- BƯỚC 3: Kiểm tra và đảm bảo các file mã nguồn mới nhất trên VPS ---
 
@@ -139,20 +139,20 @@ fc60a5d fix(running): remove duplicate Treadmill manual input banner, prevent pa
 > next build
 
 ▲ Next.js 16.4.2 (Turbopack)
-✓ Running next.config.ts took 111ms
+✓ Running next.config.ts took 102ms
 - Cache Components enabled
 - Partial Prefetching enabled
 
   Creating an optimized production build ...
-✓ Compiled successfully in 4.1s
+✓ Compiled successfully in 5.7s
   Running TypeScript ...
-  Finished TypeScript in 15.6s ...
+  Finished TypeScript in 7.9s ...
   Collecting page data using 1 worker ...
   Generating static pages using 1 worker (0/5) ...
   Generating static pages using 1 worker (1/5) 
   Generating static pages using 1 worker (2/5) 
   Generating static pages using 1 worker (3/5) 
-✓ Generating static pages using 1 worker (5/5) in 748ms
+✓ Generating static pages using 1 worker (5/5) in 880ms
   Finalizing page optimization ...
 
 Route (app)
@@ -169,26 +169,26 @@ Route (app)
 --- BƯỚC 5: Khởi động lại PM2 trên cổng 3008 ---
 
 >>> [VPS] pm2 delete gym-tracker 2>/dev/null || true
-[PM2] Applying action deleteProcessId on app [gym-tracker](ids: [ 176 ])
-[PM2] [gym-tracker](176) ✓
+[PM2] Applying action deleteProcessId on app [gym-tracker](ids: [ 188 ])
+[PM2] [gym-tracker](188) ✓
 ┌─────┬───────────────────┬─────────────┬─────────┬─────────┬──────────┬────────┬──────┬───────────┬──────────┬──────────┬──────────┬──────────┐
 │ id  │ name              │ namespace   │ version │ mode    │ pid      │ uptime │ ↺    │ status    │ cpu      │ mem      │ user     │ watching │
 ├─────┼───────────────────┼─────────────┼─────────┼─────────┼──────────┼────────┼──────┼───────────┼──────────┼──────────┼──────────┼──────────┤
-│ 16  │ agent-dech        │ default     │ N/A     │ fork    │ 295340   │ 30D    │ 1    │ online    │ 0%       │ 7.3mb    │ root     │ disabled │
-│ 15  │ agent-gehihi      │ default     │ N/A     │ fork    │ 295329   │ 30D    │ 1    │ online    │ 0%       │ 7.3mb    │ root     │ disabled │
-│ 17  │ agent-matnet      │ default     │ N/A     │ fork    │ 295355   │ 30D    │ 1    │ online    │ 0%       │ 7.5mb    │ root     │ disabled │
-│ 9   │ buzz-council      │ default     │ N/A     │ fork    │ 328221   │ 30D    │ 6    │ online    │ 0%       │ 22.7mb   │ root     │ disabled │
-│ 18  │ flowdesk          │ default     │ 0.1.0   │ fork    │ 668447   │ 15D    │ 18   │ online    │ 0%       │ 11.1mb   │ root     │ disabled │
-│ 10  │ gemini-proxy      │ default     │ N/A     │ fork    │ 3393340  │ 20D    │ 26   │ online    │ 0%       │ 9.0mb    │ root     │ disabled │
-│ 0   │ maccanh           │ default     │ 1.0.0   │ fork    │ 3956799  │ 3D     │ 84   │ online    │ 2.1%     │ 73.5mb   │ root     │ disabled │
-│ 12  │ muse-agent        │ default     │ N/A     │ fork    │ 295394   │ 30D    │ 16   │ online    │ 0%       │ 6.3mb    │ root     │ disabled │
-│ 11  │ muse-bridge       │ default     │ N/A     │ fork    │ 1391148  │ 27D    │ 1    │ online    │ 2.1%     │ 30.0mb   │ root     │ disabled │
-│ 186 │ ta-ao-reader      │ default     │ N/A     │ fork    │ 3956766  │ 3D     │ 0    │ online    │ 2.1%     │ 62.3mb   │ root     │ disabled │
-│ 185 │ taxcouncil-web    │ default     │ 16.4.2  │ fork    │ 447732   │ 16D    │ 0    │ online    │ 0%       │ 146.7mb  │ root     │ disabled │
-│ 5   │ vdisplay          │ default     │ N/A     │ fork    │ 91136    │ 32D    │ 0    │ online    │ 0%       │ 1.9mb    │ root     │ disabled │
-│ 187 │ vieneu-tts        │ default     │ 0.1.0   │ fork    │ 3956784  │ 3D     │ 0    │ online    │ 0%       │ 531.0mb  │ root     │ disabled │
+│ 16  │ agent-dech        │ default     │ N/A     │ fork    │ 295340   │ 32D    │ 1    │ online    │ 0%       │ 7.3mb    │ root     │ disabled │
+│ 15  │ agent-gehihi      │ default     │ N/A     │ fork    │ 295329   │ 32D    │ 1    │ online    │ 0%       │ 7.3mb    │ root     │ disabled │
+│ 17  │ agent-matnet      │ default     │ N/A     │ fork    │ 295355   │ 32D    │ 1    │ online    │ 0%       │ 7.5mb    │ root     │ disabled │
+│ 9   │ buzz-council      │ default     │ N/A     │ fork    │ 328221   │ 31D    │ 6    │ online    │ 0%       │ 22.7mb   │ root     │ disabled │
+│ 18  │ flowdesk          │ default     │ 0.1.0   │ fork    │ 668447   │ 16D    │ 18   │ online    │ 0%       │ 11.1mb   │ root     │ disabled │
+│ 10  │ gemini-proxy      │ default     │ N/A     │ fork    │ 3393340  │ 21D    │ 26   │ online    │ 0%       │ 9.0mb    │ root     │ disabled │
+│ 0   │ maccanh           │ default     │ 1.0.0   │ fork    │ 3956799  │ 4D     │ 84   │ online    │ 0%       │ 76.5mb   │ root     │ disabled │
+│ 12  │ muse-agent        │ default     │ N/A     │ fork    │ 295394   │ 32D    │ 16   │ online    │ 0%       │ 6.3mb    │ root     │ disabled │
+│ 11  │ muse-bridge       │ default     │ N/A     │ fork    │ 1391148  │ 28D    │ 1    │ online    │ 0%       │ 28.7mb   │ root     │ disabled │
+│ 186 │ ta-ao-reader      │ default     │ N/A     │ fork    │ 3956766  │ 4D     │ 0    │ online    │ 0%       │ 58.9mb   │ root     │ disabled │
+│ 185 │ taxcouncil-web    │ default     │ 16.4.2  │ fork    │ 447732   │ 17D    │ 0    │ online    │ 0%       │ 148.6mb  │ root     │ disabled │
+│ 5   │ vdisplay          │ default     │ N/A     │ fork    │ 91136    │ 33D    │ 0    │ online    │ 0%       │ 1.9mb    │ root     │ disabled │
+│ 187 │ vieneu-tts        │ default     │ 0.1.0   │ fork    │ 3956784  │ 4D     │ 0    │ online    │ 0%       │ 531.0mb  │ root     │ disabled │
 └─────┴───────────────────┴─────────────┴─────────┴─────────┴──────────┴────────┴──────┴───────────┴──────────┴──────────┴──────────┴──────────┘
-host metrics | cpu: 42.2% | ram usage: 71.6% | lo: ⇓ 0.005mb/s ⇑ 0.005mb/s | ens192: ⇓ 0.05mb/s ⇑ 0.006mb/s drop 38/min | disk: ⇓ 1.048mb/s ⇑ 0.569mb/s / 63.59%
+host metrics | cpu: 26.7% | ram usage: 64.5% | lo: ⇓ 0.005mb/s ⇑ 0.005mb/s | ens192: ⇓ 0.057mb/s ⇑ 0.006mb/s | disk: ⇓ 1.502mb/s ⇑ 0.394mb/s / 63.85%
 
 >>> [VPS] cd /var/www/gym-tracker && pm2 start npm --name "gym-tracker" -- run start
 [PM2] Starting /usr/bin/npm in fork_mode (1 instance)
@@ -196,22 +196,22 @@ host metrics | cpu: 42.2% | ram usage: 71.6% | lo: ⇓ 0.005mb/s ⇑ 0.005mb/s |
 ┌─────┬───────────────────┬─────────────┬─────────┬─────────┬──────────┬────────┬──────┬───────────┬──────────┬──────────┬──────────┬──────────┐
 │ id  │ name              │ namespace   │ version │ mode    │ pid      │ uptime │ ↺    │ status    │ cpu      │ mem      │ user     │ watching │
 ├─────┼───────────────────┼─────────────┼─────────┼─────────┼──────────┼────────┼──────┼───────────┼──────────┼──────────┼──────────┼──────────┤
-│ 16  │ agent-dech        │ default     │ N/A     │ fork    │ 295340   │ 30D    │ 1    │ online    │ 0%       │ 7.3mb    │ root     │ disabled │
-│ 15  │ agent-gehihi      │ default     │ N/A     │ fork    │ 295329   │ 30D    │ 1    │ online    │ 0%       │ 7.3mb    │ root     │ disabled │
-│ 17  │ agent-matnet      │ default     │ N/A     │ fork    │ 295355   │ 30D    │ 1    │ online    │ 0%       │ 7.5mb    │ root     │ disabled │
-│ 9   │ buzz-council      │ default     │ N/A     │ fork    │ 328221   │ 30D    │ 6    │ online    │ 0%       │ 22.7mb   │ root     │ disabled │
-│ 18  │ flowdesk          │ default     │ 0.1.0   │ fork    │ 668447   │ 15D    │ 18   │ online    │ 0%       │ 11.1mb   │ root     │ disabled │
-│ 10  │ gemini-proxy      │ default     │ N/A     │ fork    │ 3393340  │ 20D    │ 26   │ online    │ 0%       │ 9.0mb    │ root     │ disabled │
-│ 188 │ gym-tracker       │ default     │ N/A     │ fork    │ 930180   │ 0s     │ 0    │ online    │ 0%       │ 23.3mb   │ root     │ disabled │
-│ 0   │ maccanh           │ default     │ 1.0.0   │ fork    │ 3956799  │ 3D     │ 84   │ online    │ 0%       │ 73.5mb   │ root     │ disabled │
-│ 12  │ muse-agent        │ default     │ N/A     │ fork    │ 295394   │ 30D    │ 16   │ online    │ 0%       │ 6.3mb    │ root     │ disabled │
-│ 11  │ muse-bridge       │ default     │ N/A     │ fork    │ 1391148  │ 27D    │ 1    │ online    │ 0%       │ 30.0mb   │ root     │ disabled │
-│ 186 │ ta-ao-reader      │ default     │ N/A     │ fork    │ 3956766  │ 3D     │ 0    │ online    │ 0%       │ 62.3mb   │ root     │ disabled │
-│ 185 │ taxcouncil-web    │ default     │ 16.4.2  │ fork    │ 447732   │ 16D    │ 0    │ online    │ 0%       │ 147.2mb  │ root     │ disabled │
-│ 5   │ vdisplay          │ default     │ N/A     │ fork    │ 91136    │ 32D    │ 0    │ online    │ 0%       │ 1.9mb    │ root     │ disabled │
-│ 187 │ vieneu-tts        │ default     │ 0.1.0   │ fork    │ 3956784  │ 3D     │ 0    │ online    │ 0%       │ 531.0mb  │ root     │ disabled │
+│ 16  │ agent-dech        │ default     │ N/A     │ fork    │ 295340   │ 32D    │ 1    │ online    │ 0%       │ 7.3mb    │ root     │ disabled │
+│ 15  │ agent-gehihi      │ default     │ N/A     │ fork    │ 295329   │ 32D    │ 1    │ online    │ 0%       │ 7.3mb    │ root     │ disabled │
+│ 17  │ agent-matnet      │ default     │ N/A     │ fork    │ 295355   │ 32D    │ 1    │ online    │ 0%       │ 7.5mb    │ root     │ disabled │
+│ 9   │ buzz-council      │ default     │ N/A     │ fork    │ 328221   │ 31D    │ 6    │ online    │ 0%       │ 22.7mb   │ root     │ disabled │
+│ 18  │ flowdesk          │ default     │ 0.1.0   │ fork    │ 668447   │ 16D    │ 18   │ online    │ 0%       │ 11.1mb   │ root     │ disabled │
+│ 10  │ gemini-proxy      │ default     │ N/A     │ fork    │ 3393340  │ 21D    │ 26   │ online    │ 0%       │ 9.0mb    │ root     │ disabled │
+│ 189 │ gym-tracker       │ default     │ N/A     │ fork    │ 1249792  │ 0s     │ 0    │ online    │ 0%       │ 18.6mb   │ root     │ disabled │
+│ 0   │ maccanh           │ default     │ 1.0.0   │ fork    │ 3956799  │ 4D     │ 84   │ online    │ 0%       │ 77.0mb   │ root     │ disabled │
+│ 12  │ muse-agent        │ default     │ N/A     │ fork    │ 295394   │ 32D    │ 16   │ online    │ 0%       │ 6.3mb    │ root     │ disabled │
+│ 11  │ muse-bridge       │ default     │ N/A     │ fork    │ 1391148  │ 28D    │ 1    │ online    │ 0%       │ 29.1mb   │ root     │ disabled │
+│ 186 │ ta-ao-reader      │ default     │ N/A     │ fork    │ 3956766  │ 4D     │ 0    │ online    │ 0%       │ 58.4mb   │ root     │ disabled │
+│ 185 │ taxcouncil-web    │ default     │ 16.4.2  │ fork    │ 447732   │ 17D    │ 0    │ online    │ 0%       │ 149.1mb  │ root     │ disabled │
+│ 5   │ vdisplay          │ default     │ N/A     │ fork    │ 91136    │ 33D    │ 0    │ online    │ 0%       │ 1.9mb    │ root     │ disabled │
+│ 187 │ vieneu-tts        │ default     │ 0.1.0   │ fork    │ 3956784  │ 4D     │ 0    │ online    │ 0%       │ 531.0mb  │ root     │ disabled │
 └─────┴───────────────────┴─────────────┴─────────┴─────────┴──────────┴────────┴──────┴───────────┴──────────┴──────────┴──────────┴──────────┘
-host metrics | cpu: 42.2% | ram usage: 71.6% | lo: ⇓ 0.005mb/s ⇑ 0.005mb/s | ens192: ⇓ 0.05mb/s ⇑ 0.006mb/s drop 38/min | disk: ⇓ 1.048mb/s ⇑ 0.569mb/s / 63.59%
+host metrics | cpu: 26.7% | ram usage: 64.5% | lo: ⇓ 0.005mb/s ⇑ 0.005mb/s | ens192: ⇓ 0.057mb/s ⇑ 0.006mb/s | disk: ⇓ 1.502mb/s ⇑ 0.394mb/s / 63.85%
 
 >>> [VPS] pm2 save
 [PM2] Saving current process list...
@@ -223,22 +223,22 @@ host metrics | cpu: 42.2% | ram usage: 71.6% | lo: ⇓ 0.005mb/s ⇑ 0.005mb/s |
 ┌─────┬───────────────────┬─────────────┬─────────┬─────────┬──────────┬────────┬──────┬───────────┬──────────┬──────────┬──────────┬──────────┐
 │ id  │ name              │ namespace   │ version │ mode    │ pid      │ uptime │ ↺    │ status    │ cpu      │ mem      │ user     │ watching │
 ├─────┼───────────────────┼─────────────┼─────────┼─────────┼──────────┼────────┼──────┼───────────┼──────────┼──────────┼──────────┼──────────┤
-│ 16  │ agent-dech        │ default     │ N/A     │ fork    │ 295340   │ 30D    │ 1    │ online    │ 0%       │ 7.3mb    │ root     │ disabled │
-│ 15  │ agent-gehihi      │ default     │ N/A     │ fork    │ 295329   │ 30D    │ 1    │ online    │ 0%       │ 7.3mb    │ root     │ disabled │
-│ 17  │ agent-matnet      │ default     │ N/A     │ fork    │ 295355   │ 30D    │ 1    │ online    │ 0%       │ 7.5mb    │ root     │ disabled │
-│ 9   │ buzz-council      │ default     │ N/A     │ fork    │ 328221   │ 30D    │ 6    │ online    │ 0%       │ 22.7mb   │ root     │ disabled │
-│ 18  │ flowdesk          │ default     │ 0.1.0   │ fork    │ 668447   │ 15D    │ 18   │ online    │ 0%       │ 11.1mb   │ root     │ disabled │
-│ 10  │ gemini-proxy      │ default     │ N/A     │ fork    │ 3393340  │ 20D    │ 26   │ online    │ 0%       │ 9.0mb    │ root     │ disabled │
-│ 188 │ gym-tracker       │ default     │ N/A     │ fork    │ 930180   │ 5s     │ 0    │ online    │ 0%       │ 59.8mb   │ root     │ disabled │
-│ 0   │ maccanh           │ default     │ 1.0.0   │ fork    │ 3956799  │ 3D     │ 84   │ online    │ 0%       │ 73.6mb   │ root     │ disabled │
-│ 12  │ muse-agent        │ default     │ N/A     │ fork    │ 295394   │ 30D    │ 16   │ online    │ 0%       │ 6.3mb    │ root     │ disabled │
-│ 11  │ muse-bridge       │ default     │ N/A     │ fork    │ 1391148  │ 27D    │ 1    │ online    │ 0%       │ 30.5mb   │ root     │ disabled │
-│ 186 │ ta-ao-reader      │ default     │ N/A     │ fork    │ 3956766  │ 3D     │ 0    │ online    │ 0%       │ 61.9mb   │ root     │ disabled │
-│ 185 │ taxcouncil-web    │ default     │ 16.4.2  │ fork    │ 447732   │ 16D    │ 0    │ online    │ 0%       │ 147.3mb  │ root     │ disabled │
-│ 5   │ vdisplay          │ default     │ N/A     │ fork    │ 91136    │ 32D    │ 0    │ online    │ 0%       │ 1.9mb    │ root     │ disabled │
-│ 187 │ vieneu-tts        │ default     │ 0.1.0   │ fork    │ 3956784  │ 3D     │ 0    │ online    │ 0%       │ 531.0mb  │ root     │ disabled │
+│ 16  │ agent-dech        │ default     │ N/A     │ fork    │ 295340   │ 32D    │ 1    │ online    │ 0%       │ 7.3mb    │ root     │ disabled │
+│ 15  │ agent-gehihi      │ default     │ N/A     │ fork    │ 295329   │ 32D    │ 1    │ online    │ 0%       │ 7.3mb    │ root     │ disabled │
+│ 17  │ agent-matnet      │ default     │ N/A     │ fork    │ 295355   │ 32D    │ 1    │ online    │ 0%       │ 7.5mb    │ root     │ disabled │
+│ 9   │ buzz-council      │ default     │ N/A     │ fork    │ 328221   │ 31D    │ 6    │ online    │ 0%       │ 22.7mb   │ root     │ disabled │
+│ 18  │ flowdesk          │ default     │ 0.1.0   │ fork    │ 668447   │ 16D    │ 18   │ online    │ 0%       │ 11.1mb   │ root     │ disabled │
+│ 10  │ gemini-proxy      │ default     │ N/A     │ fork    │ 3393340  │ 21D    │ 26   │ online    │ 0%       │ 9.0mb    │ root     │ disabled │
+│ 189 │ gym-tracker       │ default     │ N/A     │ fork    │ 1249792  │ 5s     │ 0    │ online    │ 0%       │ 57.9mb   │ root     │ disabled │
+│ 0   │ maccanh           │ default     │ 1.0.0   │ fork    │ 3956799  │ 4D     │ 84   │ online    │ 0%       │ 76.8mb   │ root     │ disabled │
+│ 12  │ muse-agent        │ default     │ N/A     │ fork    │ 295394   │ 32D    │ 16   │ online    │ 0%       │ 6.3mb    │ root     │ disabled │
+│ 11  │ muse-bridge       │ default     │ N/A     │ fork    │ 1391148  │ 28D    │ 1    │ online    │ 0%       │ 29.1mb   │ root     │ disabled │
+│ 186 │ ta-ao-reader      │ default     │ N/A     │ fork    │ 3956766  │ 4D     │ 0    │ online    │ 0%       │ 58.6mb   │ root     │ disabled │
+│ 185 │ taxcouncil-web    │ default     │ 16.4.2  │ fork    │ 447732   │ 17D    │ 0    │ online    │ 0%       │ 148.8mb  │ root     │ disabled │
+│ 5   │ vdisplay          │ default     │ N/A     │ fork    │ 91136    │ 33D    │ 0    │ online    │ 0%       │ 1.9mb    │ root     │ disabled │
+│ 187 │ vieneu-tts        │ default     │ 0.1.0   │ fork    │ 3956784  │ 4D     │ 0    │ online    │ 0%       │ 531.0mb  │ root     │ disabled │
 └─────┴───────────────────┴─────────────┴─────────┴─────────┴──────────┴────────┴──────┴───────────┴──────────┴──────────┴──────────┴──────────┘
-host metrics | cpu: 42.2% | ram usage: 71.6% | lo: ⇓ 0.005mb/s ⇑ 0.005mb/s | ens192: ⇓ 0.05mb/s ⇑ 0.006mb/s drop 38/min | disk: ⇓ 1.048mb/s ⇑ 0.569mb/s / 63.59%
+host metrics | cpu: 26.7% | ram usage: 64.5% | lo: ⇓ 0.005mb/s ⇑ 0.005mb/s | ens192: ⇓ 0.057mb/s ⇑ 0.006mb/s | disk: ⇓ 1.502mb/s ⇑ 0.394mb/s / 63.85%
   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
                                  Dload  Upload   Total   Spent    Left  Speed
   0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0HTTP/1.1 200 OK
@@ -250,10 +250,10 @@ link: </_next/static/media/3c285486269019b7-s.p.2g-0we2o5_ngd.woff2>; rel=preloa
 x-nextjs-stale-time: 300
 X-Powered-By: Next.js
 Cache-Control: s-maxage=31536000
-ETag: "y896thxd5pp8r"
+ETag: "gmnhgmialhp8r"
 Content-Type: text/html; charset=utf-8
 Content-Length: 33108
-Date: Thu, 19 Nov 2026 02:46:36 GMT
+Date: Fri, 20 Nov 2026 04:10:35 GMT
 Connection: keep-alive
 Keep-Alive: timeout=5
 
@@ -262,7 +262,7 @@ Keep-Alive: timeout=5
                                  Dload  Upload   Total   Spent    Left  Speed
   0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0HTTP/1.1 200 OK
 Server: nginx/1.24.0 (Ubuntu)
-Date: Thu, 19 Nov 2026 02:46:36 GMT
+Date: Fri, 20 Nov 2026 04:10:35 GMT
 Content-Type: text/html; charset=utf-8
 Content-Length: 33108
 Connection: keep-alive
@@ -275,7 +275,7 @@ link: </_next/static/media/3c285486269019b7-s.p.2g-0we2o5_ngd.woff2>; rel=preloa
 x-nextjs-stale-time: 300
 X-Powered-By: Next.js
 Cache-Control: s-maxage=31536000
-ETag: "y896thxd5pp8r"
+ETag: "gmnhgmialhp8r"
 
   0 33108    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
 
